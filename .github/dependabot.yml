@@ -31,7 +31,6 @@ updates:
     # the number of PRs (security updates are excluded from this limit)
     open-pull-requests-limit: 4
     schedule:
-      interval: 'weekly'
-      day: 'tuesday'
-      time: '06:00'
+      interval: 'cron'
+      cronjob: '0 6 * * 1-5'
       timezone: 'Europe/London'
